@@ -1,0 +1,69 @@
+@import url(./fonts.css);
+
+body {
+    font-size: 1.3rem;
+    color: #000;
+    /* font-weight: 300; */
+}
+::selection{
+    background-color: #000;
+    color: #fff;
+}
+section {
+    margin-top: 40px;
+    text-align: center;
+    max-width: 1320px;
+    margin-inline: auto;
+    width: 70%;
+    
+
+}
+
+main {
+    margin-top: 60px;
+    display: flex;
+    justify-content: space-between
+}
+
+header h3 {
+    padding: 0px;
+    color: #ff5e15;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 1.5px;
+    text-transform: uppercase;
+}
+
+header h2 {
+    font-weight: 200;
+    color: #000;
+    font-size: 2rem;
+    margin-top: 0;
+}
+
+div {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+}
+
+main img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.lorem {
+    font-size:18px;
+    width: 460px;
+    text-align: left;
+    color: #000;
+    font-weight: 700;
+    font-family: "Mulish", sans-serif;
+    
+}
+.name{
+    color: #ff5e15;
+    
+}

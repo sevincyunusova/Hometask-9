@@ -1,0 +1,12 @@
+@font-face {
+    font-family: "Oswald", sans-serif;
+    src: url(./fonts/static/Oswald-Medium.ttf);
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Mulish";
+    src: url(./fonts/static/Mulish-Medium.ttf);
+    font-style: normal;
+    font-display: swap;
+}

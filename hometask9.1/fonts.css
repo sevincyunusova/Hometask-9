@@ -1,0 +1,8 @@
+/* @import url(./fonts/OpenSans_Condensed-Medium.ttf); */
+@font-face {
+    font-family: "Open Sans", sans-serif;
+    src: url(./fonts/OpenSans_Condensed-Medium.ttf);
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
